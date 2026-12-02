@@ -406,6 +406,43 @@ h3 a:focus-visible {
   transform: scale(1.04);
 }
 
+.paper-media-video {
+  align-content: center;
+  padding-bottom: 12px;
+  text-decoration: none;
+}
+
+.paper-media-video:focus-visible {
+  outline: 2px solid var(--accent-2);
+  outline-offset: 3px;
+}
+
+.paper-media-play {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--panel-strong);
+  font-size: 0.86rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.paper-media-play::before {
+  content: "";
+  border: 0.38em solid transparent;
+  border-right: 0;
+  border-left: 0.6em solid currentColor;
+}
+
+.paper-media-video:hover .paper-media-play,
+.paper-media-video:focus-visible .paper-media-play {
+  background: #0b5d60;
+}
+
 .paper-meta {
   display: flex;
   flex-wrap: wrap;

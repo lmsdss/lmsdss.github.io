@@ -1,1 +1,1 @@
-https://wenfangsun.cn/
+https://wenfangsun.com/
